@@ -2,7 +2,6 @@
 #include <iostream>
 using namespace std;
 
-// Membuat node baru
 address alokasi(infotype x) {
     address P = new Node;
 
@@ -15,7 +14,7 @@ address alokasi(infotype x) {
     return P;
 }
 
-// Memasukkan node ke Binary Search Tree
+
 void insertNode(address &root, infotype x) {
     if (root == Nil) {
         root = alokasi(x);
@@ -28,7 +27,7 @@ void insertNode(address &root, infotype x) {
     }
 }
 
-// Traversal Pre-order
+
 void printPreorder(address root) {
     if (root != Nil) {
         cout << root->info << " ";
@@ -37,7 +36,7 @@ void printPreorder(address root) {
     }
 }
 
-// Traversal Post-order
+
 void printPostorder(address root) {
     if (root != Nil) {
         printPostorder(root->left);
@@ -46,7 +45,7 @@ void printPostorder(address root) {
     }
 }
 
-// Menghapus seluruh node
+
 void dealokasiTree(address root) {
     if (root != Nil) {
         dealokasiTree(root->left);
