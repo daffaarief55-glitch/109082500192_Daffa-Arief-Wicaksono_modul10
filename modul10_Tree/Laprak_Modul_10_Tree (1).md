@@ -1,6 +1,6 @@
 # Laporan Praktikum Modul 10 – Tree (Bagian Pertama)
 
-**[Nama Mahasiswa] – [NIM]**
+**[Daffa Arief Wicaksono] – [109082500192]**
 
 ## Dasar Teori
 
